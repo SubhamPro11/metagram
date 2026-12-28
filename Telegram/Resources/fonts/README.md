@@ -1,6 +1,6 @@
-# Materialgram Fonts
+# matagram Fonts
 
-This directory contains the bundled font files for the Materialgram re-skin of tdesktop.
+This directory contains the bundled font files for the matagram re-skin of tdesktop.
 
 ## Required Font Files
 

@@ -1,7 +1,7 @@
 # tdesktop → Materialgram UI Re-skin Plan
 
 **Target repo:** `C:\Users\badbo\Downloads\tdesktop-dev\metgram-main` (official Telegram Desktop / tdesktop fork)
-**Reference UI:** Materialgram (`C:\Users\badbo\Downloads\materialgram-main(2)\materialgram-main`)
+**Reference UI:** Materialgram (`C:\Users\badbo\Downloads\matagram-main(2)\matagram-main`)
 **Goal:** Re-skin metgram-main's interface to match Materialgram's Material Design — clean code base, no regressions.
 
 ---
@@ -77,7 +77,7 @@ For each, align: colors (from theme), margins/padding (no hardcoded px in `.cpp`
 - Any `.cpp` calling `.toUpper()` on UI labels — remove where Materialgram removed uppercase.
 
 ### G. Window chrome / app metadata
-- `lib/xdg/io.github.kukuruzka165.materialgram.desktop` + `.metainfo.xml` — rename app to materialgram, update comment/description.
+- `lib/xdg/io.github.SubhamPro11.matagram.desktop` + `.metainfo.xml` — rename app to matagram, update comment/description.
 - `packaging/app.ico`, `packaging/installer.wxs`, `packaging/setup.iss` — Windows branding/icon.
 - `Telegram/winrc/` — Windows version resources.
 
