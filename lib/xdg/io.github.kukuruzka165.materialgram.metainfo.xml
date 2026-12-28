@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component type="desktop">
+    <id>io.github.kukuruzka165.materialgram</id>
+    <metadata_license>CC0-1.0</metadata_license>
+    <project_license>GPL-3.0</project_license>
+    <name>materialgram</name>
+    <summary>Googlized Telegram</summary>
+    <description>
+        <p>Telegram Desktop based messenger with Material Design and additional features</p>
+    </description>
+    <categories>
+        <category>Network</category>
+        <category>InstantMessaging</category>
+    </categories>
+    <developer_name>kukuruzka165</developer_name>
+    <url type="homepage">https://github.com/kukuruzka165/materialgram</url>
+    <url type="bugtracker">https://github.com/kukuruzka165/materialgram/issues</url>
+    <keywords>
+        <keyword>tg</keyword>
+        <keyword>telegram</keyword>
+        <keyword>tdesktop</keyword>
+        <keyword>materialgram</keyword>
+        <keyword>messaging</keyword>
+        <keyword>messenger</keyword>
+        <keyword>chat</keyword>
+        <keyword>sms</keyword>
+        <keyword>im</keyword>
+    </keywords>
+    <requires>
+        <display_length compare="ge">480</display_length>
+        <internet>always</internet>
+        <control>keyboard</control>
+    </requires>
+    <supports>
+        <control>pointing</control>
+        <control>touch</control>
+    </supports>
+    <launchable type="desktop-id">io.github.kukuruzka165.materialgram.desktop</launchable>
+    <provides>
+        <binary>materialgram</binary>
+        <dbus type="session">io.github.kukuruzka165.materialgram</dbus>
+        <mediatype>x-scheme-handler/tg</mediatype>
+        <mediatype>x-scheme-handler/tonsite</mediatype>
+        <mediatype>x-scheme-handler/ton</mediatype>
+    </provides>
+</component>
