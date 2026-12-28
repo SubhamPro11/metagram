@@ -1,62 +1,25 @@
 <div align="center">
-<img src="./Telegram/Resources/art/icon512.png" width="150" align="center">
+<img src="./Telegram/Resources/art/metagram-icon.svg" width="150" align="center" alt="Metagram">
 
-# [matagram](https://github.com/SubhamPro11/matagram)
-<a href='https://flathub.org/apps/io.github.SubhamPro11.matagram'>
-  <img width='175' alt='Download on Flathub' src='https://dl.flathub.org/assets/badges/flathub-badge-en.svg'/>
-</a>
+# [Metagram](https://github.com/SubhamPro11/metagram)
 
-[![Telegram Channel](https://img.shields.io/badge/channel-blue?logo=telegram&labelColor=gray)](https://t.me/matagram)
-[![Telegram Group](https://img.shields.io/badge/chat-blue?logo=telegram&labelColor=gray)](https://t.me/matagram_chat)
-[![AUR](https://img.shields.io/badge/AUR%20package-blue?logo=archlinux&labelColor=gray)](https://aur.archlinux.org/packages?K=matagram)
-[![GitHub Downloads](https://img.shields.io/github/downloads/SubhamPro11/matagram/total?logo=github)](https://github.com/SubhamPro11/matagram/releases/latest)
+[![GitHub Releases](https://img.shields.io/github/v/release/SubhamPro11/metagram?logo=github)](https://github.com/SubhamPro11/metagram/releases)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 
-[**Telegram Desktop**](https://github.com/telegramdesktop/tdesktop) fork with Material Design and other improvements, which is based on the [Telegram API][telegram_api] and the [MTProto][telegram_proto] secure protocol.
+[**Telegram Desktop**](https://github.com/telegramdesktop/tdesktop) fork with Material Design styling and custom improvements, based on the [Telegram API][telegram_api] and the [MTProto][telegram_proto] secure protocol.
 
-The source code is published under GPLv3 with OpenSSL exception, the license is available [here][license]
-![preview](./Telegram/Resources/art/icon512.png)
+The source code is published under GPLv3 with OpenSSL exception; the license is available [here][license].
 </div>
 
 ## Features
 
-- Included own Material You theme with colorizer ([Day](https://t.me/addtheme/matagram_day), [Dark](https://t.me/addtheme/matagram_dark))
-- **Google Sans** font everywhere (except for Arabic characters, they use the **Vazirmatn** font)
-- Material icons instead of default ones
-- Ability to seek round videos (experimental)
-- Ability to delete more than 100 messages at once (experimental)
-- Ability to copy the sticker set author's id and increment
-- Ability to mention multiple users at once with right click
-- Added admin menu and chat log buttons above the members list
-- Added media preload when scrolling chats
-- Copy usernames as @example if possible
-- Use photos from @gamee in profile photo list (experimental, optional)
-- Removed message bubble tails and reverted old paddings
-- Removed "large emoji" outline
-- Removed delay when recording voice messages
-- Replaced webview platform with "android"
-- Replaced all sounds
-- Reduced jpeg compression (94% on photos, 100% on wallpapers)
-- Reduced minimum window size
-- Reduced minimum brush thickness in the photo editor
-- Reduced use of uppercase in the interface
-- Reduced some timeouts (like when opening a chat preview)
-- Increased upload speed
-- Increased max accounts limit (3/6 to 10/20)
-- Improved spoiler animation
-- Improved sticker pack menu. "Share stickers" button replaced with "Remove" + show the amount of stickers near "Add stickers"
-- Improved chat export. 10000 messages in one html document and faster file downloads
-- Improved voice messages bitrate (32 to 256)
-- Hide your phone number in profile and settings (except "My account" screen)
-- Hide phone number for non-contacts in top bar
-- Show mutual contacts
-- Show more recent stickers
-- Show online counter in large groups (experimental)
-- Show the approximate date of account creation (optional)
-- Show datacenter in profile (optional)
-- Show photo/file datacenter and original date
-- Show photo platform in media viewer
-- Show more info for unique gifts
-- If you would like to see a new feature in this list, please tell me in the [chat](https://t.me/matagram_chat)
+- Included **Google Day** and **Google Dark** Material Design themes (`Telegram/Resources/Google Day.tdesktop-theme`, `Telegram/Resources/Google Dark.tdesktop-theme`)
+- Material-style UI icons (`Telegram/Resources/icons/`) and custom Metagram app icon (`Telegram/Resources/art/metagram-icon.svg`)
+- Removed message bubble tails and updated bubble corner radius (`20px`)
+- Removed large emoji outline
+- Reduced uppercase text in the peer QR dialog and round video recorder
+- Improved chat export with date-range limits
+- Automatic loading of custom `.ttf`, `.ttc`, and `.otf` fonts from `Telegram/Resources/fonts/` at startup
 
 ## Third-party
 
@@ -75,7 +38,6 @@ The source code is published under GPLv3 with OpenSSL exception, the license is 
 * **FFmpeg** ([LGPL](https://www.ffmpeg.org/legal.html))
 * **Guideline Support Library** ([MIT License](https://github.com/Microsoft/GSL/blob/master/LICENSE))
 * **Range-v3** ([Boost License](https://github.com/ericniebler/range-v3/blob/master/LICENSE.txt))
-* **Vazirmatn font** ([SIL Open Font License 1.1](https://github.com/rastikerdar/vazirmatn/blob/master/OFL.txt))
 * **Emoji alpha codes** ([MIT License](https://github.com/emojione/emojione/blob/master/extras/alpha-codes/LICENSE.md))
 * **Catch test framework** ([Boost License](https://github.com/philsquared/Catch/blob/master/LICENSE.txt))
 * **xxHash** ([BSD License](https://github.com/Cyan4973/xxHash/blob/dev/LICENSE))
@@ -86,9 +48,21 @@ The source code is published under GPLv3 with OpenSSL exception, the license is 
 
 ## Build instructions
 
+Clone with submodules:
+
+```bash
+git clone --recursive https://github.com/SubhamPro11/metagram.git
+```
+
+Provide your own Telegram API credentials (`-DTDESKTOP_API_ID=... -DTDESKTOP_API_HASH=...`, or `-DTDESKTOP_API_TEST=ON` for local testing), then follow the platform guide:
+
 * [Windows 64-bit][win64]
 * [macOS][mac]
 * [GNU/Linux using Docker][linux]
+
+## Fonts
+
+Place custom `.ttf`, `.ttc`, or `.otf` font files (such as Google Sans or Vazirmatn) in `Telegram/Resources/fonts/` to have Metagram load them automatically at startup, then select your preferred font in Chat Settings. See [Telegram/Resources/fonts/README.md](Telegram/Resources/fonts/README.md) for details.
 
 [//]: # (LINKS)
 [telegram_api]: https://core.telegram.org
@@ -97,7 +71,3 @@ The source code is published under GPLv3 with OpenSSL exception, the license is 
 [win64]: docs/building-win.md
 [mac]: docs/building-mac.md
 [linux]: docs/building-linux.md
-
-## Fonts
-
-Materialgram uses **Google Sans** as the default UI font. Place Google Sans and Vazirmatn font files (.ttf, .otf) in `Telegram/Resources/fonts/` before building. See `Telegram/Resources/fonts/README.md` for details.
