@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <component type="desktop">
-    <id>io.github.SubhamPro11.matagram</id>
+    <id>io.github.SubhamPro11.metagram</id>
     <metadata_license>CC0-1.0</metadata_license>
     <project_license>GPL-3.0</project_license>
-    <name>matagram</name>
-    <summary>Googlized Telegram</summary>
+    <name>Metagram</name>
+    <summary>Material Design Telegram Desktop client</summary>
     <description>
         <p>Telegram Desktop based messenger with Material Design and additional features</p>
     </description>
@@ -13,13 +13,13 @@
         <category>InstantMessaging</category>
     </categories>
     <developer_name>SubhamPro11</developer_name>
-    <url type="homepage">https://github.com/SubhamPro11/matagram</url>
-    <url type="bugtracker">https://github.com/SubhamPro11/matagram/issues</url>
+    <url type="homepage">https://github.com/SubhamPro11/metagram</url>
+    <url type="bugtracker">https://github.com/SubhamPro11/metagram/issues</url>
     <keywords>
         <keyword>tg</keyword>
         <keyword>telegram</keyword>
         <keyword>tdesktop</keyword>
-        <keyword>matagram</keyword>
+        <keyword>metagram</keyword>
         <keyword>messaging</keyword>
         <keyword>messenger</keyword>
         <keyword>chat</keyword>
@@ -35,10 +35,10 @@
         <control>pointing</control>
         <control>touch</control>
     </supports>
-    <launchable type="desktop-id">io.github.SubhamPro11.matagram.desktop</launchable>
+    <launchable type="desktop-id">io.github.SubhamPro11.metagram.desktop</launchable>
     <provides>
-        <binary>matagram</binary>
-        <dbus type="session">io.github.SubhamPro11.matagram</dbus>
+        <binary>Telegram</binary>
+        <dbus type="session">io.github.SubhamPro11.metagram</dbus>
         <mediatype>x-scheme-handler/tg</mediatype>
         <mediatype>x-scheme-handler/tonsite</mediatype>
         <mediatype>x-scheme-handler/ton</mediatype>

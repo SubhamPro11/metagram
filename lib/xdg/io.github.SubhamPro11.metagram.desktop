@@ -1,15 +1,15 @@
 [Desktop Entry]
-Name=matagram
+Name=Metagram
 Comment=Unofficial Telegram Desktop with Material Design
-TryExec=matagram
-Exec=matagram -- %U
-Icon=io.github.SubhamPro11.matagram
+TryExec=Telegram
+Exec=Telegram -- %U
+Icon=io.github.SubhamPro11.metagram
 Terminal=false
-StartupWMClass=matagram
+StartupWMClass=Telegram
 Type=Application
 Categories=Chat;Network;InstantMessaging;Qt;
 MimeType=x-scheme-handler/tg;x-scheme-handler/tonsite;x-scheme-handler/ton;
-Keywords=tg;chat;im;messaging;messenger;sms;tdesktop;telegram;matagram
+Keywords=tg;chat;im;messaging;messenger;sms;tdesktop;telegram;metagram
 Actions=quit;
 DBusActivatable=true
 SingleMainWindow=true
@@ -17,6 +17,6 @@ X-GNOME-UsesNotifications=true
 X-GNOME-SingleWindow=true
 
 [Desktop Action quit]
-Exec=matagram -quit
-Name=Quit matagram
+Exec=Telegram -quit
+Name=Quit Metagram
 Icon=application-exit
