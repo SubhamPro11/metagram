@@ -6729,23 +6729,6 @@ QRect Message::countGeometry() const {
 Ui::BubbleRounding Message::countMessageRounding() const {
 	const auto smallTop = isBubbleAttachedToPrevious();
 	const auto smallBottom = isBubbleAttachedToNext();
-	const auto media = smallBottom ? nullptr : this->media();
-	const auto rich = smallBottom ? nullptr : richpage();
-	const auto item = data();
-	const auto keyboard = item->inlineReplyKeyboard();
-	const auto richMediaAtBottom = [&] {
-		using Block = Iv::Markdown::MarkdownArticleEdgeBlock;
-		const auto edges = countRichPageBubbleEdges();
-		return edges.bottom
-			&& !edges.infoBelow
-			&& (rich->article.edgeBlocks().bottom == Block::VisualMedia);
-	};
-	const auto skipTail = smallBottom
-		|| (media && media->skipBubbleTail())
-		|| (rich && richMediaAtBottom())
-		|| (keyboard != nullptr)
-		|| item->isFakeAboutView()
-		|| isCommentsRootView();
 	const auto right = hasRightLayout();
 	using Corner = Ui::BubbleCornerRounding;
 	return Ui::BubbleRounding{
